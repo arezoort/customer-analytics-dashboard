@@ -1,5 +1,14 @@
 # Customer Analytics & Business Intelligence Dashboard
 
+## Live Interactive Dashboard
+
+[Launch Interactive Dashboard](https://arezoort.github.io/customer-analytics-dashboard/dashboard.html)
+
+Explore sales performance, customer behavior, KPIs, and RFM segmentation using interactive filters.
+
+This portfolio project uses synthetic data. The live dashboard is web-based; Power BI implementation guidance is provided separately.
+
+
 ## Project Overview
 
 An end-to-end data analytics project focused on customer behavior, sales performance, and business intelligence using Python, SQL, and Power BI.
