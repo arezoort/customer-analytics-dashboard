@@ -59,3 +59,19 @@ Arezoo Zare
 Software Engineer | Data Science & Analytics | Business Intelligence
 
 [LinkedIn](https://www.linkedin.com/in/arezooozare)
+
+
+## Data Visualization
+
+### Monthly Sales Trend
+![Monthly Sales](monthly_sales.png)
+
+### Sales by Product Category
+![Sales by Category](sales_by_category.png)
+
+### Sales by Channel
+![Sales by Channel](sales_by_channel.png)
+
+### Customer Segmentation (RFM)
+![Customer Segments](customer_segments.png)
+
